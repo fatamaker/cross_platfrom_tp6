@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1053875340803",
+    "project_id": "usingfirebase-9508e",
+    "storage_bucket": "usingfirebase-9508e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1053875340803:android:df5f2dd247f0ba7e007036",
+        "android_client_info": {
+          "package_name": "mrad.rayen.firebase_demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBd_d2PSHbjr0vYyowN2pnSSqjt8zJssm8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
