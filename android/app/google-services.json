@@ -1,21 +1,21 @@
 {
   "project_info": {
-    "project_number": "1053875340803",
-    "project_id": "usingfirebase-9508e",
-    "storage_bucket": "usingfirebase-9508e.firebasestorage.app"
+    "project_number": "679600438313",
+    "project_id": "usingfirebase-77841",
+    "storage_bucket": "usingfirebase-77841.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:1053875340803:android:df5f2dd247f0ba7e007036",
+        "mobilesdk_app_id": "1:679600438313:android:50ce7b4695856a2c5ef038",
         "android_client_info": {
-          "package_name": "mrad.rayen.firebase_demo"
+          "package_name": "ker.fatma.firebase_demo"
         }
       },
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyBd_d2PSHbjr0vYyowN2pnSSqjt8zJssm8"
+          "current_key": "AIzaSyCrRnLhCN1YGTMHoI1bAWlT5ALHQns_Uzs"
         }
       ],
       "services": {

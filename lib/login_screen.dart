@@ -69,8 +69,8 @@ class _LoginScreenState extends State<LoginScreen> {
         child: ElevatedButton(
           style: ButtonStyle(
             backgroundColor:
-                MaterialStateProperty.all(Theme.of(context).primaryColorLight),
-            shape: MaterialStateProperty.all<RoundedRectangleBorder>(
+                WidgetStateProperty.all(Theme.of(context).primaryColorLight),
+            shape: WidgetStateProperty.all<RoundedRectangleBorder>(
               RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(24.0),
                 side: const BorderSide(color: Colors.red),
